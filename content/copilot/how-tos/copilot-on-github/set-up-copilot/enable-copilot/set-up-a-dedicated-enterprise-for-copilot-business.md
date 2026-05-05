@@ -22,6 +22,8 @@ With a dedicated enterprise account, you get enterprise-grade identity provider 
 
 ## Create an enterprise account
 
+Starting April 22, 2026, new self-serve sign-ups for Copilot Business for organizations on GitHub Free and GitHub Team plans, and GITHUB ENTERPRISE TRIALS, are temporarily paused.
+
 > [!IMPORTANT]
 > If you purchased {% data variables.copilot.copilot_business_short %} through {% data variables.product.company_short %}'s sales team, your enterprise account is already created. Skip to the next section.
 
